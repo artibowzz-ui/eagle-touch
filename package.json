@@ -9,12 +9,16 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@astryxdesign/cli": "^0.7.22",
+    "@astryxdesign/core": "^0.7.22",
+    "@astryxdesign/theme-neutral": "^0.7.22",
     "@phosphor-icons/react": "^2.1.7",
+    "@stylexjs/stylex": "^0.19.2",
+    "@supabase/supabase-js": "^2.57.4",
     "motion": "^12.23.0",
     "next": "^15.5.27",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "@supabase/supabase-js": "^2.57.4"
+    "react-dom": "^19.1.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.11",
